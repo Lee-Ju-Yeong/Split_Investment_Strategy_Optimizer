@@ -1,10 +1,8 @@
 # 현재 작업과 확인 범위
 
-## 개별주 연구의 다음 순서 · 2026-11-21
+## 분할매매 연구 최종 판단 · 2026-11-26
 
-시장 ETF와 비슷한 최대낙폭에서 비용 차감 후 초과수익을 낼 수 있는지 종목 선정과 분할매매를 나누어 평가한다.
-첫 작업은 과거 개별주 연구 DB를 찾아, 수익성 악화를 이유로 보류했다면 실제 주문이 달라졌을 추가매수 사례를 셀 수 있는지 확인하는 것이다.
-현재 설정 DB에는 필요한 재무·시가총액·등급 표가 없다. [논의 결과와 첫 작업의 완료 기준](todos/2026_11_21-stock-selection-and-additional-buys.md)
+비용을 뺀 장기 수익률을 높이기 위한 ETF 분할매매 연구는 종료했고, 개별주 분할매매는 초과수익을 입증하지 못해 보류했다. [최종 판단과 재개 조건](https://github.com/Lee-Ju-Yeong/Split_Investment_Strategy_Optimizer/blob/f2a3e88a4eede97fcc72ecd38d662e416b730b50/todos/done_2026_11_26-split-strategy-review.md) · [초기 연구 계획](todos/2026_11_21-stock-selection-and-additional-buys.md)
 
 ## ETF M5 정식 탐색 R1 종료 · 후보 승격 보류
 
